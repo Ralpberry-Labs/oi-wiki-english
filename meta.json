@@ -1,0 +1,5 @@
+{
+  "description": "OI Wiki in English: a competitive programming reference with tested C++ templates (segment tree, Fenwick, DSU, Dijkstra, SCC, LCA, max flow, KMP, hashing, convex hull) and 130+ CSES and AtCoder practice problems by topic.",
+  "topics": ["oi-wiki", "competitive-programming", "cpp", "algorithms", "data-structures", "cses", "codeforces", "atcoder", "icpc", "olympiad", "usaco", "segment-tree", "templates"],
+  "pages": true
+}
